@@ -1,0 +1,17 @@
+{
+  "name": "Nexa Official",
+  "short_name": "Nexa",
+  "description": "Your People, Your Story.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071326",
+  "theme_color": "#071326",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
